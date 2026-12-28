@@ -1,4 +1,4 @@
-# My Facebook Engine
+# My Social Network Core
 
 A simple Facebook-like engine built with Python. This project allows users to create accounts, log in, publish posts, view a feed, and manage their account data.
 
@@ -24,8 +24,8 @@ I built this project to practice Python programming, database management, and ba
 ### Clone the repository
 
 ```bash
-git clone https://github.com/SebasCusu/my-facebook-engine.git
-cd my-facebook-engine
+git clone https://github.com/SebasCusu/social-network-core.git
+cd social-network-core
 ```
 
 ### Install dependencies
@@ -37,7 +37,7 @@ pip install -r requirements.txt
 ### Run the project
 
 ```bash
-python engine.py
+python main.py
 ```
 
 ## What I Learned
@@ -52,4 +52,4 @@ python engine.py
 
 **SebasCusu**
 
-GitHub: [@SebasCusu](https://github.com/SebasCusu)
+GitHub: https://github.com/SebasCusu
