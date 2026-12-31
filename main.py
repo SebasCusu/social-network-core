@@ -39,7 +39,7 @@ def user_session(eng: FacebookEngine, username: str) -> None:
                 print(users_data)
 
             elif option == 4:
-                print("Leaving Facebook!")
+                print("Leaving Social Network!")
                 break
 
             else:
