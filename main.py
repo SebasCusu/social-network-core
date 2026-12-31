@@ -16,7 +16,7 @@ def main_menu(username):
     print("[4] Exit")
     
     
-def user_session(eng: FacebookEngine, username: str) -> None:
+def user_session(eng: Engine, username: str) -> None:
     try:
         while True:
             print(f"\nWelcome, {username.capitalize()}")
@@ -50,7 +50,7 @@ def user_session(eng: FacebookEngine, username: str) -> None:
         
 def main():
     try:
-        eng = FacebookEngine()
+        eng = Engine()
         login_menu()
 
         option = int(input(": "))
