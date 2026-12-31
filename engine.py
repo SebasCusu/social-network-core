@@ -1,9 +1,9 @@
 from database import Database
 
-class FacebookEngine:
+class Engine:
     # Bridges the CLI menus to the Database layer.
     def __init__(self):
-        self.db = Database('facebook_db.db')
+        self.db = Database('social_net_db.db')
         
     def register_account(self, username : str, password : str, created_at : str)-> None:
         self.db.insert_user_data(str(username), str(password), str(created_at))
