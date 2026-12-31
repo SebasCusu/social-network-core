@@ -3,7 +3,7 @@ from datetime import datetime
 
 def login_menu()-> None:
     # Authentication menu shown before the user has a session.
-    print("Facebook Engine")
+    print("Social Network (Fake Facebook :D)")
     print("\n[1] Register Account")
     print("[2] Login")
     
